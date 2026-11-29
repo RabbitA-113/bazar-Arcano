@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cambia tus datos personales, tu dirección y tu tarjeta.">
+    <title>Mi cuenta | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table class="diseno">
+            <caption><h1>Mi cuenta</h1></caption>
+            <tr>
+                <td>
+                    <form id="form-cuenta" method="post" novalidate>
+                        <details class="seccion" open>
+                            <summary>Datos personales</summary>
+                            <table>
+                                <tr><td><label for="cuenta-nombre">Nombre completo</label></td><td><input type="text" id="cuenta-nombre" name="cuenta-nombre"><small id="ayuda-cuenta-nombre"></small></td></tr>
+                                <tr><td><label for="cuenta-genero">Género</label></td><td><select id="cuenta-genero" name="cuenta-genero"><option>Femenino</option><option>Masculino</option><option>No binario</option><option>Prefiero no decirlo</option></select></td></tr>
+                                <tr><td><label for="cuenta-nacimiento">Fecha de nacimiento</label></td><td><input type="date" id="cuenta-nacimiento" name="cuenta-nacimiento"><small id="ayuda-cuenta-nacimiento"></small></td></tr>
+                                <tr><td><label for="cuenta-correo">Correo electrónico</label></td><td><input type="email" id="cuenta-correo" name="cuenta-correo" readonly><small id="ayuda-cuenta-correo"></small></td></tr>
+                            </table>
+                        </details>
+                        <details class="seccion">
+                            <summary>Dirección</summary>
+                            <table>
+                                <tr><td><label for="cuenta-calle">Calle y número</label></td><td><input type="text" id="cuenta-calle" name="cuenta-calle"><small id="ayuda-cuenta-calle"></small></td></tr>
+                                <tr><td><label for="cuenta-colonia">Colonia</label></td><td><input type="text" id="cuenta-colonia" name="cuenta-colonia"><small id="ayuda-cuenta-colonia"></small></td></tr>
+                                <tr><td><label for="cuenta-ciudad">Ciudad</label></td><td><input type="text" id="cuenta-ciudad" name="cuenta-ciudad"><small id="ayuda-cuenta-ciudad"></small></td></tr>
+                                <tr><td><label for="cuenta-estado">Estado</label></td><td><input type="text" id="cuenta-estado" name="cuenta-estado"><small id="ayuda-cuenta-estado"></small></td></tr>
+                                <tr><td><label for="cuenta-cp">Código postal</label></td><td><input type="text" id="cuenta-cp" name="cuenta-cp" maxlength="5"><small id="ayuda-cuenta-cp"></small></td></tr>
+                                <tr><td><label for="cuenta-pais">País</label></td><td><input type="text" id="cuenta-pais" name="cuenta-pais"><small id="ayuda-cuenta-pais"></small></td></tr>
+                            </table>
+                        </details>
+                        <details class="seccion">
+                            <summary>Tarjeta de pago (simulada, no uses una tarjeta real)</summary>
+                            <table>
+                                <tr><td><label for="tarjeta-titular">Nombre en la tarjeta</label></td><td><input type="text" id="tarjeta-titular" name="tarjeta-titular"><small id="ayuda-tarjeta-titular"></small></td></tr>
+                                <tr><td><label for="tarjeta-numero">Número de tarjeta</label></td><td><input type="text" id="tarjeta-numero" name="tarjeta-numero" maxlength="19" placeholder="0000 0000 0000 0000"><small id="ayuda-tarjeta-numero"></small></td></tr>
+                                <tr><td><label for="tarjeta-vencimiento">Vencimiento</label></td><td><input type="text" id="tarjeta-vencimiento" name="tarjeta-vencimiento" maxlength="5" placeholder="MM/AA"><small id="ayuda-tarjeta-vencimiento"></small></td></tr>
+                                <tr><td><label for="tarjeta-cvv">Código de seguridad</label></td><td><input type="password" id="tarjeta-cvv" name="tarjeta-cvv" maxlength="4"><small id="ayuda-tarjeta-cvv"></small></td></tr>
+                            </table>
+                        </details>
+                        <details class="seccion">
+                            <summary>Sesión y cuenta</summary>
+                            <table>
+                                <tr><td><button type="submit" form="ir" formaction="login.html" id="cambiar-cuenta">Cambiar de cuenta</button> <button type="button" id="abrir-eliminar" class="peligro">Eliminar cuenta</button></td></tr>
+                            </table>
+                        </details>
+                        <table>
+                            <tr><td><button type="submit">Guardar cambios</button> <span id="mensaje-cuenta" hidden>Tus datos se guardaron.</span></td></tr>
+                        </table>
+                    </form>
+                </td>
+            </tr>
+        </table>
+        <dialog id="dialogo-eliminar">
+            <form method="dialog">
+                <p>¿Seguro que quieres eliminar tu cuenta? No se puede deshacer.</p>
+                <button value="cancelar">Cancelar</button> <button value="confirmar" id="confirmar-eliminar" class="peligro">Sí, eliminar</button>
+            </form>
+        </dialog>
+    </main>
+    <footer class="pie-cuenta">
+        <p>Tu cuenta en Bazar Arcano. Tus datos se guardan solo en este equipo.</p>
+        <p><button type="submit" form="ir" formaction="cuenta.html" class="suave activa">Mi perfil</button><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="login.html" class="suave">Cambiar de cuenta</button></p>
+    </footer>
+</body>
+</html>

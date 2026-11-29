@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cambia la fuente, el tamaño, el tema y el idioma.">
+    <title>Configuración | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <form id="form-configuracion" method="post">
+            <table>
+                <caption><h1>Configuración</h1></caption>
+                <tr><th>Fuente de letra</th><td><label><input type="radio" name="fuente" value="predeterminada" checked> Predeterminada</label> <label><input type="radio" name="fuente" value="simple"> Simple</label></td></tr>
+                <tr><th><label for="tamano-letra">Tamaño de letra</label></th><td><input type="range" id="tamano-letra" name="tamano" min="14" max="22" value="16"> <output id="tamano-valor">16 px</output></td></tr>
+                <tr><th>Tema</th><td><label><input type="radio" name="tema" value="claro" checked> Modo claro</label> <label><input type="radio" name="tema" value="oscuro"> Modo oscuro</label></td></tr>
+                <tr><th><label for="idioma">Idioma</label></th><td><select id="idioma" name="idioma"><option value="es">Español</option><option value="en">English</option></select></td></tr>
+                <tr><td colspan="2"><button type="submit">Guardar</button> <button type="reset">Restablecer</button> <span id="mensaje-configuracion" hidden>Configuración guardada.</span></td></tr>
+                <tr><td colspan="2" id="vista-previa">Así se verá el texto de la tienda con tu configuración.</td></tr>
+            </table>
+        </form>
+    </main>
+    <footer class="pie-cuenta">
+        <p>Tu cuenta en Bazar Arcano. Tus datos se guardan solo en este equipo.</p>
+        <p><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button><button type="submit" form="ir" formaction="configuracion.html" class="suave activa">Configuración</button><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="login.html" class="suave">Cambiar de cuenta</button></p>
+    </footer>
+</body>
+</html>

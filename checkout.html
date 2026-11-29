@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirma tu envío y tu pago.">
+    <title>Realizar pedido | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <form id="form-pedido" method="post" novalidate>
+            <table>
+                <caption><h1>Realizar pedido</h1></caption>
+                <tr><th colspan="2">Datos de envío</th></tr>
+                <tr><td><label for="pedido-nombre">Nombre de quien recibe</label></td><td><input type="text" id="pedido-nombre" name="pedido-nombre"><small id="ayuda-pedido-nombre"></small></td></tr>
+                <tr><td><label for="pedido-calle">Calle y número</label></td><td><input type="text" id="pedido-calle" name="pedido-calle"><small id="ayuda-pedido-calle"></small></td></tr>
+                <tr><td><label for="pedido-ciudad">Ciudad</label></td><td><input type="text" id="pedido-ciudad" name="pedido-ciudad"><small id="ayuda-pedido-ciudad"></small></td></tr>
+                <tr><td><label for="pedido-cp">Código postal</label></td><td><input type="text" id="pedido-cp" name="pedido-cp" maxlength="5"><small id="ayuda-pedido-cp"></small></td></tr>
+                <tr><td><label for="pedido-telefono">Teléfono</label></td><td><input type="tel" id="pedido-telefono" name="pedido-telefono"><small id="ayuda-pedido-telefono"></small></td></tr>
+                <tr><th colspan="2">Método de envío</th></tr>
+                <tr><td colspan="2">
+                        <label class="objeto-normal"><input type="radio" name="envio" value="estandar" checked> Estándar (3 a 7 días): $99.00</label>
+                        <label class="objeto-normal"><input type="radio" name="envio" value="express"> Exprés (1 a 2 días): $199.00</label>
+                        <label class="objeto-normal"><input type="radio" name="envio" value="tienda"> Recoger en tienda: gratis</label>
+                </td></tr>
+                <tr><th colspan="2">Pago con tarjeta (simulado, no uses una tarjeta real)</th></tr>
+                <tr><td><label for="pago-titular">Nombre en la tarjeta</label></td><td><input type="text" id="pago-titular" name="pago-titular"><small id="ayuda-pago-titular"></small></td></tr>
+                <tr><td><label for="pago-numero">Número de tarjeta</label></td><td><input type="text" id="pago-numero" name="pago-numero" maxlength="19" placeholder="0000 0000 0000 0000"><small id="ayuda-pago-numero"></small></td></tr>
+                <tr><td><label for="pago-vencimiento">Vencimiento</label></td><td><input type="text" id="pago-vencimiento" name="pago-vencimiento" maxlength="5" placeholder="MM/AA"><small id="ayuda-pago-vencimiento"></small></td></tr>
+                <tr><td><label for="pago-cvv">Código de seguridad</label></td><td><input type="password" id="pago-cvv" name="pago-cvv" maxlength="4"><small id="ayuda-pago-cvv"></small></td></tr>
+                <tr><th>Total a pagar</th><td id="resumen-total">$2,379.00</td></tr>
+                <tr><td colspan="2"><button type="submit" form="ir" formaction="carrito.html" class="suave">Volver al carrito</button> <button type="submit">Confirmar pedido</button></td></tr>
+                <tr><td colspan="2"><p id="pedido-confirmado" hidden>¡Pedido confirmado! Tu número de pedido es <strong id="numero-pedido">BA-0000</strong>.</p></td></tr>
+            </table>
+        </form>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

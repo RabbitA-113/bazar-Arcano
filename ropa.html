@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Capas, sombreros y botas con encantamientos.">
+    <title>Ropa mágica | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="seccion-ropa">
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary class="activa">Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave activa" aria-current="page">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table class="diseno">
+            <caption><h1>Ropa mágica</h1><p>Capas, sombreros y botas con encantamientos.</p></caption>
+            <tr>
+                <td>
+                    <div class="rejilla rejilla-ropa">
+                        <div class="tarjeta" data-id="r01" data-categoria="ropa" data-precio="1800"><img src="images/capa-invisibilidad.jpg" alt="Capa de invisibilidad"><h2>Capa de invisibilidad</h2><p>$1,800.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r02" data-categoria="ropa" data-precio="552.5"><img src="images/sombrero-bruja.jpg" alt="Sombrero de bruja clásico"><h2>Sombrero de bruja clásico</h2><p><del>$650.00</del> $552.50 <span class="etiqueta">-15%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r03" data-categoria="ropa" data-precio="1200"><img src="images/botas-siete-leguas.jpg" alt="Botas de siete leguas"><h2>Botas de siete leguas</h2><p>$1,200.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r04" data-categoria="ropa" data-precio="720"><img src="images/tunica-aprendiz.jpg" alt="Túnica de mago aprendiz"><h2>Túnica de mago aprendiz</h2><p><del>$900.00</del> $720.00 <span class="etiqueta">-20%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r05" data-categoria="ropa" data-precio="560"><img src="images/guantes-dragon.jpg" alt="Guantes de piel de dragón"><h2>Guantes de piel de dragón</h2><p>$560.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r06" data-categoria="ropa" data-precio="342"><img src="images/bufanda-aurora.jpg" alt="Bufanda de aurora boreal"><h2>Bufanda de aurora boreal</h2><p><del>$380.00</del> $342.00 <span class="etiqueta">-10%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r07" data-categoria="ropa" data-precio="540"><img src="images/capucha-sombras.jpg" alt="Capucha de sombras"><h2>Capucha de sombras</h2><p><del>$720.00</del> $540.00 <span class="etiqueta">-25%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r08" data-categoria="ropa" data-precio="420"><img src="images/cinturon-herbolario.jpg" alt="Cinturón de herbolario"><h2>Cinturón de herbolario</h2><p>$420.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r09" data-categoria="ropa" data-precio="1650"><img src="images/capa-estelar.jpg" alt="Capa de terciopelo estelar"><h2>Capa de terciopelo estelar</h2><p>$1,650.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r10" data-categoria="ropa" data-precio="663"><img src="images/sombrero-estrellado.jpg" alt="Sombrero de mago estrellado"><h2>Sombrero de mago estrellado</h2><p><del>$780.00</del> $663.00 <span class="etiqueta">-15%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r11" data-categoria="ropa" data-precio="520"><img src="images/mandil-alquimista.jpg" alt="Mandil de alquimista"><h2>Mandil de alquimista</h2><p>$520.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="r12" data-categoria="ropa" data-precio="152"><img src="images/calcetines-nube.jpg" alt="Calcetines de nube"><h2>Calcetines de nube</h2><p><del>$190.00</del> $152.00 <span class="etiqueta">-20%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                    </div>
+                </td>
+            </tr>
+            <tr><td><form action="catalogo.html" method="get"><input type="hidden" name="categoria" value="ropa"><button type="submit" class="suave">Ver en el catálogo con filtros</button></form></td></tr>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

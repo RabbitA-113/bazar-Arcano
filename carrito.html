@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Revisa tu carrito y realiza tu pedido.">
+    <title>Carrito de compras | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave activa">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table id="tabla-carrito">
+            <caption><h1>Carrito de compras</h1></caption>
+            <thead>
+                <tr><th>Producto</th><th>Precio</th><th>Cantidad</th><th>Subtotal</th><th>Quitar</th></tr>
+            </thead>
+            <tbody id="carrito-lineas">
+                <tr><th scope="row">Capa de invisibilidad</th><td>$1,800.00</td><td><input type="number" class="cantidad-linea" value="1" min="1" aria-label="Cantidad"></td><td>$1,800.00</td><td><button type="button" class="peligro">Quitar</button></td></tr>
+                <tr><th scope="row">Polvo de estrella fugaz</th><td>$240.00</td><td><input type="number" class="cantidad-linea" value="2" min="1" aria-label="Cantidad"></td><td>$480.00</td><td><button type="button" class="peligro">Quitar</button></td></tr>
+            </tbody>
+            <tfoot>
+                <tr id="carrito-vacio" hidden><td colspan="5">Tu carrito está vacío. Explora el catálogo para encontrar algo mágico.</td></tr>
+                <tr><th colspan="3">Subtotal</th><td colspan="2" id="resumen-subtotal">$2,280.00</td></tr>
+                <tr><th colspan="3">Envío</th><td colspan="2" id="resumen-envio">$99.00</td></tr>
+                <tr><th colspan="3">Total</th><td colspan="2" id="resumen-total">$2,379.00</td></tr>
+                <tr><td colspan="5"><button type="submit" form="ir" formaction="catalogo.html">Seguir comprando</button> <button type="button" id="vaciar-carrito">Vaciar carrito</button> <button type="submit" form="ir" formaction="checkout.html">Realizar pedido</button></td></tr>
+            </tfoot>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

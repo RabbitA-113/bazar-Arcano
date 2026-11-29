@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Varitas, grimorios, cristales y calderos.">
+    <title>Objetos encantados | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="seccion-objetos">
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary class="activa">Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave activa" aria-current="page">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table class="diseno">
+            <caption><h1>Objetos encantados</h1><p>Varitas, grimorios, cristales y calderos.</p></caption>
+            <tr>
+                <td>
+                    <div class="rejilla rejilla-objetos">
+                        <div class="tarjeta" data-id="o01" data-categoria="objetos" data-precio="850"><img src="images/varita-roble.jpg" alt="Varita de roble"><h2>Varita de roble</h2><p>$850.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o02" data-categoria="objetos" data-precio="1350"><img src="images/grimorio-hechizos.jpg" alt="Grimorio de hechizos"><h2>Grimorio de hechizos</h2><p><del>$1,500.00</del> $1,350.00 <span class="etiqueta">-10%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o03" data-categoria="objetos" data-precio="2200"><img src="images/bola-cristal.jpg" alt="Bola de cristal"><h2>Bola de cristal</h2><p>$2,200.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o04" data-categoria="objetos" data-precio="490"><img src="images/caldero-cobre.jpg" alt="Caldero de cobre"><h2>Caldero de cobre</h2><p><del>$700.00</del> $490.00 <span class="etiqueta">-30%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o05" data-categoria="objetos" data-precio="480"><img src="images/amuleto-proteccion.jpg" alt="Amuleto de protección"><h2>Amuleto de protección</h2><p>$480.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o06" data-categoria="objetos" data-precio="312"><img src="images/pendulo-cuarzo.jpg" alt="Péndulo de cuarzo"><h2>Péndulo de cuarzo</h2><p><del>$390.00</del> $312.00 <span class="etiqueta">-20%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o07" data-categoria="objetos" data-precio="1100"><img src="images/escoba-ceniza.jpg" alt="Escoba de ceniza"><h2>Escoba de ceniza</h2><p>$1,100.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o08" data-categoria="objetos" data-precio="807.5"><img src="images/reloj-arena.jpg" alt="Reloj de arena del tiempo"><h2>Reloj de arena del tiempo</h2><p><del>$950.00</del> $807.50 <span class="etiqueta">-15%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o09" data-categoria="objetos" data-precio="980"><img src="images/libro-pociones.jpg" alt="Libro de pociones"><h2>Libro de pociones</h2><p>$980.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o10" data-categoria="objetos" data-precio="448"><img src="images/linterna-luciernagas.jpg" alt="Linterna de luciérnagas"><h2>Linterna de luciérnagas</h2><p><del>$560.00</del> $448.00 <span class="etiqueta">-20%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o11" data-categoria="objetos" data-precio="340"><img src="images/mapa-constelaciones.jpg" alt="Mapa de constelaciones"><h2>Mapa de constelaciones</h2><p>$340.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="o12" data-categoria="objetos" data-precio="1615"><img src="images/baculo-cristal.jpg" alt="Báculo de cristal"><h2>Báculo de cristal</h2><p><del>$1,900.00</del> $1,615.00 <span class="etiqueta">-15%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                    </div>
+                </td>
+            </tr>
+            <tr><td><form action="catalogo.html" method="get"><input type="hidden" name="categoria" value="objetos"><button type="submit" class="suave">Ver en el catálogo con filtros</button></form></td></tr>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

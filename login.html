@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entra a tu cuenta o crea una nueva.">
+    <title>Iniciar sesión | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table class="diseno">
+            <caption><h1>Bienvenido a Bazar Arcano</h1></caption>
+            <tr>
+                <th><h2>Ya tengo una cuenta</h2></th>
+                <th><h2>Soy nuevo</h2></th>
+            </tr>
+            <tr>
+                <td>
+                    <form id="form-login" method="post" novalidate>
+                        <table>
+                            <tr><td><label for="login-correo">Correo electrónico</label></td><td><input type="email" id="login-correo" name="login-correo"><small id="ayuda-login-correo"></small></td></tr>
+                            <tr><td><label for="login-contrasena">Contraseña</label></td><td><input type="password" id="login-contrasena" name="login-contrasena"><small id="ayuda-login-contrasena"></small></td></tr>
+                            <tr><td colspan="2"><label><input type="checkbox" id="recordarme"> Recordarme en este equipo</label></td></tr>
+                            <tr><td colspan="2"><button type="submit">Iniciar sesión</button> <button type="submit" form="ir" formaction="contacto.html" class="suave">¿Olvidaste tu contraseña?</button></td></tr>
+                            <tr><td colspan="2"><p id="mensaje-login" hidden>Entraste a tu cuenta.</p></td></tr>
+                        </table>
+                    </form>
+                </td>
+                <td>
+                    <p>Crea tu cuenta gratis para guardar tus datos y seguir tus pedidos.</p>
+                    <button type="submit" form="ir" formaction="registro.html">Registrarme por primera vez</button>
+                </td>
+            </tr>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

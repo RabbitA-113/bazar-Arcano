@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="El propósito, los objetivos y la visión de Bazar Arcano.">
+    <title>Nuestra visión | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary>Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave activa" aria-current="page">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table>
+            <caption><h1>Nuestra visión</h1></caption>
+            <tr><th>Propósito</th><td>Bazar Arcano existe para acercar la magia cotidiana a todas las personas. Reunimos ropa, ingredientes y objetos mágicos seleccionados con cuidado para que cada cliente pueda vivir su fantasía con productos de calidad.</td></tr>
+            <tr><th>Visión</th><td>Ser la tienda en línea de referencia de objetos mágicos en el mundo hispano: un bazar donde la fantasía se siente real, cuidada y accesible, y que inspire a nuevas generaciones a imaginar.</td></tr>
+        </table>
+        <table>
+            <caption><h2>Nuestros objetivos</h2></caption>
+            <thead>
+                <tr><th>Objetivo</th><th>Qué significa para ti</th></tr>
+            </thead>
+            <tr><th scope="row">Variedad</th><td>Reunir en un solo lugar ropa, ingredientes y objetos mágicos para todo tipo de hechicero.</td></tr>
+            <tr><th scope="row">Calidad</th><td>Elegir cada producto con cuidado y explicar con claridad qué es y para qué sirve.</td></tr>
+            <tr><th scope="row">Facilidad</th><td>Ofrecer una tienda sencilla de usar, con carrito, descuentos y un pedido en pocos pasos.</td></tr>
+            <tr><th scope="row">Comunidad</th><td>Crear un espacio donde las personas aficionadas a la fantasía descubran, aprendan y compartan.</td></tr>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>

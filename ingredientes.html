@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Raíces, polvos y lágrimas para tus pociones.">
+    <title>Ingredientes | Bazar Arcano</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="seccion-ingredientes">
+    <form id="ir" method="get"></form>
+    <header class="caja">
+        <div><button type="submit" form="ir" formaction="index.html" class="logo suave"><img src="images/logo.png" alt="" width="40" height="40"> Bazar Arcano</button></div>
+        <nav>
+            <button type="submit" form="ir" formaction="index.html" class="suave">Inicio</button>
+            <button type="submit" form="ir" formaction="catalogo.html" class="suave">Catálogo</button>
+            <details class="desplegable">
+                <summary class="activa">Categorías</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ropa.html" class="suave">Ropa</button></li>
+                    <li><button type="submit" form="ir" formaction="ingredientes.html" class="suave activa" aria-current="page">Ingredientes</button></li>
+                    <li><button type="submit" form="ir" formaction="objetos.html" class="suave">Objetos</button></li>
+                </ul>
+            </details>
+            <button type="submit" form="ir" formaction="descuentos.html" class="suave">Descuentos</button>
+            <button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button>
+            <details class="desplegable">
+                <summary>Ayuda</summary>
+                <ul>
+                    <li><button type="submit" form="ir" formaction="ayuda.html" class="suave">Preguntas frecuentes</button></li>
+                    <li><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button></li>
+                    <li><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos y Condiciones</button></li>
+                </ul>
+            </details>
+        </nav>
+        <div>
+            <button type="submit" form="ir" formaction="carrito.html" class="suave">Carrito (<span id="contador-carrito">0</span>)</button>
+            <button type="button" id="boton-tema" class="suave">Modo oscuro</button>
+            <span class="menu-cuenta">
+                <button type="button" id="boton-cuenta" class="suave">Mi cuenta</button>
+                <ul id="lista-cuenta" class="lista-oculta">
+                    <li><button type="submit" form="ir" formaction="cuenta.html" class="suave">Mi perfil</button></li>
+                    <li><button type="submit" form="ir" formaction="configuracion.html" class="suave">Configuración</button></li>
+                    <li><button type="submit" form="ir" formaction="login.html" class="suave">Iniciar sesión</button></li>
+                    <li><button type="submit" form="ir" formaction="registro.html" class="suave">Registrarse</button></li>
+                </ul>
+            </span>
+        </div>
+    </header>
+    <main>
+        <table class="diseno">
+            <caption><h1>Ingredientes</h1><p>Raíces, polvos y lágrimas para tus pociones.</p></caption>
+            <tr>
+                <td>
+                    <div class="rejilla rejilla-ingredientes">
+                        <div class="tarjeta" data-id="i01" data-categoria="ingredientes" data-precio="150"><img src="images/raiz-mandragora.jpg" alt="Raíz de mandrágora"><h2>Raíz de mandrágora</h2><p>$150.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i02" data-categoria="ingredientes" data-precio="240"><img src="images/polvo-estrella.jpg" alt="Polvo de estrella fugaz"><h2>Polvo de estrella fugaz</h2><p><del>$320.00</del> $240.00 <span class="etiqueta">-25%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i03" data-categoria="ingredientes" data-precio="2500"><img src="images/lagrimas-fenix.jpg" alt="Lágrimas de fénix"><h2>Lágrimas de fénix</h2><p>$2,500.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i04" data-categoria="ingredientes" data-precio="81"><img src="images/ojo-triton.jpg" alt="Ojo de tritón"><h2>Ojo de tritón</h2><p><del>$90.00</del> $81.00 <span class="etiqueta">-10%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i05" data-categoria="ingredientes" data-precio="130"><img src="images/petalos-luna.jpg" alt="Pétalos de luna"><h2>Pétalos de luna</h2><p>$130.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i06" data-categoria="ingredientes" data-precio="178.5"><img src="images/cola-salamandra.jpg" alt="Cola de salamandra"><h2>Cola de salamandra</h2><p><del>$210.00</del> $178.50 <span class="etiqueta">-15%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i07" data-categoria="ingredientes" data-precio="340"><img src="images/esencia-trueno.jpg" alt="Esencia de trueno"><h2>Esencia de trueno</h2><p>$340.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i08" data-categoria="ingredientes" data-precio="76"><img src="images/hongo-brillante.jpg" alt="Hongo brillante del bosque"><h2>Hongo brillante del bosque</h2><p><del>$95.00</del> $76.00 <span class="etiqueta">-20%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i09" data-categoria="ingredientes" data-precio="260"><img src="images/escamas-sirena.jpg" alt="Escamas de sirena"><h2>Escamas de sirena</h2><p>$260.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i10" data-categoria="ingredientes" data-precio="157.5"><img src="images/miel-dorada.jpg" alt="Miel de abeja dorada"><h2>Miel de abeja dorada</h2><p><del>$175.00</del> $157.50 <span class="etiqueta">-10%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i11" data-categoria="ingredientes" data-precio="120"><img src="images/ceniza-volcan.jpg" alt="Ceniza de volcán"><h2>Ceniza de volcán</h2><p>$120.00</p><button type="button" class="agregar">Agregar al carrito</button></div>
+                        <div class="tarjeta" data-id="i12" data-categoria="ingredientes" data-precio="172.5"><img src="images/flor-loto.jpg" alt="Flor de loto nocturna"><h2>Flor de loto nocturna</h2><p><del>$230.00</del> $172.50 <span class="etiqueta">-25%</span></p><button type="button" class="agregar">Agregar al carrito</button></div>
+                    </div>
+                </td>
+            </tr>
+            <tr><td><form action="catalogo.html" method="get"><input type="hidden" name="categoria" value="ingredientes"><button type="submit" class="suave">Ver en el catálogo con filtros</button></form></td></tr>
+        </table>
+    </main>
+    <footer class="pie-simple">
+        <p>&copy; 2026 Bazar Arcano</p>
+        <p><button type="submit" form="ir" formaction="ayuda.html" class="suave">Ayuda</button><button type="submit" form="ir" formaction="contacto.html" class="suave">Contacto</button><button type="submit" form="ir" formaction="terminos.html" class="suave">Términos</button><button type="submit" form="ir" formaction="vision.html" class="suave">Visión</button></p>
+    </footer>
+</body>
+</html>
